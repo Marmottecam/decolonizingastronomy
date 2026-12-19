@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111b25">
+<meta name="description" content="Decolonizing Astronomy explores the relationships between astronomy, colonialism, and Indigenous knowledges and perspectives.">
+<link rel="canonical" href="https://decolonizingastronomy.ca/">
+<title>Decolonizing Astronomy</title>
+<style>
+:root{color-scheme:dark;--paper:#f3f0e7;--muted:#b1bcc3;--accent:#e4b987;--line:rgba(215,226,233,.18);--bg:#111b25}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;width:100%}
+body{background:var(--bg);color:var(--paper);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
+.frame{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;max-width:1600px;margin:auto;padding:clamp(28px,5vw,80px);position:relative;isolation:isolate}
+.header{display:flex;align-items:center;gap:12px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+.mark{display:inline-grid;place-items:center;width:26px;height:26px;color:var(--accent);font-size:25px;line-height:1}
+.header a{font-size:13px;letter-spacing:.02em;color:var(--muted);text-decoration:none;overflow-wrap:anywhere}
+a:hover{text-decoration:underline;color:var(--paper)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:6px;border-radius:1px}
+.content{flex:1;display:grid;grid-template-columns: minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:clamp(32px,6vw,100px);padding:clamp(50px,9vh,110px) 0}
+.copy{position:relative;z-index:2}
+.status{display:flex;align-items:center;gap:12px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:0 0 24px}
+.status:before{content:"";display:block;width:32px;height:1px;background:var(--accent)}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(3rem,6.3vw,7rem);font-weight:400;line-height:.99;letter-spacing:-.062em;margin:0 0 32px}
+h1 span{display:block}
+.lede{font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.23rem,2.1vw,1.65rem);max-width:27em;line-height:1.47;margin:0 0 20px;color:#eee9df}
+.note{font-size:1rem;color:var(--muted);max-width:35em;margin:0}
+.sky{position:relative;width:100%;aspect-ratio:1;max-width:620px;justify-self:end;overflow:hidden;border:1px solid var(--line);border-radius:50%;background:radial-gradient(ellipse at 45% 55%,#253b46 0%,#162936 35%,#0b1622 70%,#0a131c 100%);box-shadow:0 0 95px #385a6530;isolation:isolate}
+.sky:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 40% 33%,#c3a2721c,transparent 38%),radial-gradient(ellipse at 55% 70%,#5a95ac25,transparent 55%);transform:rotate(-22deg)}
+.ring{position:absolute;inset:var(--inset);border:1px solid rgba(167,193,202,.15);border-radius:50%}
+.axis{position:absolute;width:100%;height:100%;inset:0;border-radius:50%;background:linear-gradient(0deg,transparent calc(50% - .5px),#a8c0ca24 50%,transparent calc(50% + .5px)),linear-gradient(90deg,transparent calc(50% - .5px),#a8c0ca24 50%,transparent calc(50% + .5px));transform:rotate(34deg)}
+.orbit{position:absolute;width:117%;height:42%;left:-8.5%;top:29%;border:1px solid rgba(228,185,135,.40);border-radius:50%;transform:rotate(-30deg)}
+.orbit.second{height:83%;width:44%;left:28%;top:8.5%;transform:rotate(35deg);border-color:rgba(167,193,202,.21)}
+.star{position:absolute;left:var(--x);top:var(--y);height:var(--s);width:var(--s);border-radius:50%;background:var(--c);opacity:var(--o);box-shadow:0 0 5px var(--c)}
+.bright{position:absolute;left:var(--x);top:var(--y);width:17px;height:17px;transform:translate(-50%,-50%);filter:drop-shadow(0 0 8px #f6e9bd);background:linear-gradient(90deg,transparent 0%,#f5e8c4 50%,transparent 100%) center/100% 1px no-repeat,linear-gradient(0deg,transparent 0%,#f5e8c4 50%,transparent 100%) center/1px 100% no-repeat,radial-gradient(circle,#fffce9 0 10%,#f4d6a2 13%,transparent 25%)}
+.footer{border-top:1px solid var(--line);padding-top:20px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;color:var(--muted);font-size:12px}
+.footer p{margin:0}
+@media(max-width:760px){.frame{padding:26px 24px}.content{grid-template-columns:1fr;gap:42px;padding:53px 0}.sky{width:min(78%,340px);justify-self:center}h1{font-size:clamp(2.75rem,10.8vw,5rem);margin-bottom:23px}.status{margin-bottom:22px}.footer{padding-top:18px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="frame">
+<header class="header">
+<span class="mark" aria-hidden="true">✧</span>
+<a href="https://decolonizingastronomy.ca/">decolonizingastronomy.ca</a>
+</header>
+<main class="content">
+<section class="copy" aria-labelledby="title">
+<p class="status">Website coming soon</p>
+<h1 id="title"><span>Decolonizing</span><span>Astronomy</span></h1>
+<p class="lede">Exploring the relationships between astronomy, colonialism, and Indigenous knowledges and perspectives.</p>
+<p class="note">A space for research, reflection, and dialogue about the histories of astronomy, how knowledge of the sky has been used, and whose voices are heard.</p>
+</section>
+<!-- An original, abstract celestial chart; not a map of an actual sky or a representation of Indigenous star traditions. -->
+<div class="sky" aria-hidden="true">
+<div class="axis"></div>
+<div class="ring" style="--inset:9%"></div>
+<div class="ring" style="--inset:21%"></div>
+<div class="ring" style="--inset:33%"></div>
+<div class="ring" style="--inset:44%"></div>
+<div class="orbit"></div>
+<div class="orbit second"></div>
+<i class="star" style="--x:93.04%;--y:65.10%;--s:0.8px;--c:#e6eced;--o:0.47"></i>
+<i class="star" style="--x:55.91%;--y:2.95%;--s:2.3px;--c:#c2d3e1;--o:0.50"></i>
+<i class="star" style="--x:62.68%;--y:78.47%;--s:0.8px;--c:#f4ddba;--o:0.24"></i>
+<i class="star" style="--x:15.66%;--y:32.15%;--s:1.7px;--c:#c2d3e1;--o:0.25"></i>
+<i class="star" style="--x:13.45%;--y:72.18%;--s:0.8px;--c:#e6eced;--o:0.79"></i>
+<i class="star" style="--x:89.53%;--y:38.57%;--s:1.2px;--c:#e6eced;--o:0.61"></i>
+<i class="star" style="--x:27.09%;--y:57.72%;--s:1.2px;--c:#e6eced;--o:0.46"></i>
+<i class="star" style="--x:49.02%;--y:26.18%;--s:0.8px;--c:#e6eced;--o:0.63"></i>
+<i class="star" style="--x:30.47%;--y:18.20%;--s:2.3px;--c:#f4ddba;--o:0.62"></i>
+<i class="star" style="--x:52.00%;--y:74.48%;--s:1.7px;--c:#f4ddba;--o:0.22"></i>
+<i class="star" style="--x:56.26%;--y:87.88%;--s:1.7px;--c:#f4ddba;--o:0.79"></i>
+<i class="star" style="--x:13.24%;--y:72.59%;--s:1.7px;--c:#e6eced;--o:0.36"></i>
+<i class="star" style="--x:49.00%;--y:12.82%;--s:1.2px;--c:#c2d3e1;--o:0.80"></i>
+<i class="star" style="--x:46.68%;--y:76.94%;--s:0.8px;--c:#e6eced;--o:0.26"></i>
+<i class="star" style="--x:75.12%;--y:20.88%;--s:1.7px;--c:#e6eced;--o:0.31"></i>
+<i class="star" style="--x:20.31%;--y:30.09%;--s:2.3px;--c:#f4ddba;--o:0.35"></i>
+<i class="star" style="--x:45.85%;--y:31.19%;--s:1.2px;--c:#f4ddba;--o:0.37"></i>
+<i class="star" style="--x:19.90%;--y:56.74%;--s:1.7px;--c:#c2d3e1;--o:0.24"></i>
+<i class="star" style="--x:41.60%;--y:11.51%;--s:0.8px;--c:#f4ddba;--o:0.69"></i>
+<i class="star" style="--x:85.45%;--y:62.56%;--s:0.8px;--c:#c2d3e1;--o:0.27"></i>
+<i class="star" style="--x:53.07%;--y:16.10%;--s:2.3px;--c:#c2d3e1;--o:0.70"></i>
+<i class="star" style="--x:57.42%;--y:22.51%;--s:1.7px;--c:#c2d3e1;--o:0.79"></i>
+<i class="star" style="--x:19.47%;--y:21.38%;--s:0.8px;--c:#f4ddba;--o:0.80"></i>
+<i class="star" style="--x:75.46%;--y:85.44%;--s:1.2px;--c:#e6eced;--o:0.49"></i>
+<i class="star" style="--x:28.86%;--y:43.03%;--s:2.3px;--c:#f4ddba;--o:0.62"></i>
+<i class="star" style="--x:63.20%;--y:74.23%;--s:0.8px;--c:#c2d3e1;--o:0.44"></i>
+<i class="star" style="--x:57.21%;--y:7.97%;--s:1.2px;--c:#f4ddba;--o:0.76"></i>
+<i class="star" style="--x:19.33%;--y:20.04%;--s:1.2px;--c:#f4ddba;--o:0.78"></i>
+<i class="star" style="--x:22.20%;--y:62.01%;--s:1.7px;--c:#f4ddba;--o:0.66"></i>
+<i class="star" style="--x:22.63%;--y:45.58%;--s:1.2px;--c:#f4ddba;--o:0.83"></i>
+<i class="star" style="--x:67.03%;--y:51.38%;--s:0.8px;--c:#f4ddba;--o:0.56"></i>
+<i class="star" style="--x:15.04%;--y:81.84%;--s:0.8px;--c:#f4ddba;--o:0.54"></i>
+<i class="star" style="--x:58.96%;--y:66.40%;--s:1.2px;--c:#e6eced;--o:0.40"></i>
+<i class="star" style="--x:33.67%;--y:78.00%;--s:0.8px;--c:#f4ddba;--o:0.70"></i>
+<i class="star" style="--x:72.56%;--y:86.41%;--s:0.8px;--c:#c2d3e1;--o:0.31"></i>
+<i class="star" style="--x:21.67%;--y:76.04%;--s:1.2px;--c:#c2d3e1;--o:0.26"></i>
+<i class="star" style="--x:41.17%;--y:4.00%;--s:0.8px;--c:#f4ddba;--o:0.41"></i>
+<i class="star" style="--x:62.07%;--y:28.89%;--s:1.2px;--c:#f4ddba;--o:0.35"></i>
+<i class="star" style="--x:39.01%;--y:77.35%;--s:0.8px;--c:#e6eced;--o:0.34"></i>
+<i class="star" style="--x:50.06%;--y:20.23%;--s:1.2px;--c:#e6eced;--o:0.34"></i>
+<i class="star" style="--x:51.22%;--y:40.47%;--s:0.8px;--c:#c2d3e1;--o:0.48"></i>
+<i class="star" style="--x:49.30%;--y:45.56%;--s:1.7px;--c:#c2d3e1;--o:0.22"></i>
+<i class="star" style="--x:48.47%;--y:25.28%;--s:0.8px;--c:#c2d3e1;--o:0.45"></i>
+<i class="star" style="--x:29.38%;--y:56.69%;--s:0.8px;--c:#f4ddba;--o:0.57"></i>
+<i class="star" style="--x:45.98%;--y:96.98%;--s:1.2px;--c:#e6eced;--o:0.22"></i>
+<i class="star" style="--x:77.24%;--y:28.24%;--s:1.7px;--c:#e6eced;--o:0.64"></i>
+<i class="star" style="--x:65.07%;--y:92.30%;--s:0.8px;--c:#c2d3e1;--o:0.72"></i>
+<i class="star" style="--x:24.06%;--y:31.05%;--s:2.3px;--c:#e6eced;--o:0.24"></i>
+<i class="star" style="--x:49.55%;--y:3.80%;--s:1.7px;--c:#c2d3e1;--o:0.62"></i>
+<i class="star" style="--x:87.69%;--y:64.57%;--s:0.8px;--c:#f4ddba;--o:0.57"></i>
+<i class="star" style="--x:54.47%;--y:15.93%;--s:0.8px;--c:#e6eced;--o:0.76"></i>
+<i class="star" style="--x:36.80%;--y:55.11%;--s:2.3px;--c:#f4ddba;--o:0.64"></i>
+<i class="star" style="--x:50.88%;--y:24.76%;--s:1.2px;--c:#f4ddba;--o:0.68"></i>
+<i class="star" style="--x:40.41%;--y:91.29%;--s:1.7px;--c:#e6eced;--o:0.31"></i>
+<i class="star" style="--x:49.37%;--y:73.89%;--s:2.3px;--c:#c2d3e1;--o:0.20"></i>
+<i class="star" style="--x:36.16%;--y:67.65%;--s:0.8px;--c:#f4ddba;--o:0.78"></i>
+<i class="star" style="--x:48.87%;--y:2.78%;--s:0.8px;--c:#f4ddba;--o:0.40"></i>
+<i class="star" style="--x:69.26%;--y:31.92%;--s:0.8px;--c:#c2d3e1;--o:0.78"></i>
+<i class="star" style="--x:75.40%;--y:52.42%;--s:2.3px;--c:#f4ddba;--o:0.56"></i>
+<i class="star" style="--x:74.77%;--y:12.72%;--s:1.7px;--c:#c2d3e1;--o:0.27"></i>
+<i class="star" style="--x:60.77%;--y:34.96%;--s:0.8px;--c:#c2d3e1;--o:0.38"></i>
+<i class="star" style="--x:64.13%;--y:74.44%;--s:2.3px;--c:#f4ddba;--o:0.40"></i>
+<i class="star" style="--x:23.85%;--y:24.48%;--s:0.8px;--c:#e6eced;--o:0.85"></i>
+<i class="star" style="--x:51.70%;--y:74.43%;--s:0.8px;--c:#f4ddba;--o:0.64"></i>
+<i class="star" style="--x:78.78%;--y:58.99%;--s:1.2px;--c:#f4ddba;--o:0.64"></i>
+<i class="star" style="--x:34.76%;--y:82.06%;--s:1.2px;--c:#f4ddba;--o:0.60"></i>
+<i class="star" style="--x:46.68%;--y:3.49%;--s:0.8px;--c:#f4ddba;--o:0.32"></i>
+<i class="star" style="--x:76.42%;--y:80.58%;--s:1.7px;--c:#e6eced;--o:0.23"></i>
+<i class="star" style="--x:32.06%;--y:88.98%;--s:1.7px;--c:#e6eced;--o:0.68"></i>
+<i class="star" style="--x:94.35%;--y:37.80%;--s:1.2px;--c:#e6eced;--o:0.36"></i>
+<i class="star" style="--x:34.58%;--y:57.30%;--s:0.8px;--c:#e6eced;--o:0.26"></i>
+<i class="star" style="--x:28.29%;--y:87.69%;--s:0.8px;--c:#c2d3e1;--o:0.27"></i>
+<i class="star" style="--x:80.09%;--y:83.02%;--s:1.7px;--c:#e6eced;--o:0.83"></i>
+<i class="star" style="--x:85.60%;--y:29.72%;--s:0.8px;--c:#f4ddba;--o:0.33"></i>
+<i class="star" style="--x:36.39%;--y:63.00%;--s:1.2px;--c:#c2d3e1;--o:0.47"></i>
+<i class="star" style="--x:89.15%;--y:43.59%;--s:2.3px;--c:#e6eced;--o:0.29"></i>
+<i class="star" style="--x:48.47%;--y:38.78%;--s:0.8px;--c:#f4ddba;--o:0.40"></i>
+<i class="star" style="--x:43.61%;--y:80.50%;--s:0.8px;--c:#c2d3e1;--o:0.37"></i>
+<i class="star" style="--x:93.85%;--y:67.41%;--s:1.2px;--c:#f4ddba;--o:0.46"></i>
+<i class="star" style="--x:78.50%;--y:60.00%;--s:1.2px;--c:#f4ddba;--o:0.52"></i>
+<i class="star" style="--x:58.64%;--y:83.77%;--s:0.8px;--c:#c2d3e1;--o:0.33"></i>
+<i class="star" style="--x:80.09%;--y:35.11%;--s:2.3px;--c:#f4ddba;--o:0.77"></i>
+<i class="star" style="--x:82.71%;--y:65.06%;--s:1.2px;--c:#c2d3e1;--o:0.83"></i>
+<i class="star" style="--x:51.03%;--y:73.65%;--s:1.2px;--c:#c2d3e1;--o:0.78"></i>
+<i class="star" style="--x:69.60%;--y:70.39%;--s:1.2px;--c:#f4ddba;--o:0.24"></i>
+<i class="star" style="--x:96.69%;--y:58.13%;--s:0.8px;--c:#c2d3e1;--o:0.64"></i>
+<i class="star" style="--x:24.03%;--y:87.65%;--s:1.2px;--c:#e6eced;--o:0.76"></i>
+<i class="star" style="--x:70.49%;--y:28.64%;--s:1.2px;--c:#c2d3e1;--o:0.74"></i>
+<i class="star" style="--x:55.34%;--y:5.08%;--s:1.2px;--c:#f4ddba;--o:0.27"></i>
+<i class="star" style="--x:48.73%;--y:49.09%;--s:0.8px;--c:#f4ddba;--o:0.45"></i>
+<i class="star" style="--x:67.04%;--y:53.60%;--s:0.8px;--c:#f4ddba;--o:0.45"></i>
+<i class="star" style="--x:66.80%;--y:35.17%;--s:0.8px;--c:#c2d3e1;--o:0.52"></i>
+<i class="star" style="--x:40.13%;--y:67.85%;--s:1.2px;--c:#e6eced;--o:0.39"></i>
+<i class="star" style="--x:83.13%;--y:63.44%;--s:2.3px;--c:#c2d3e1;--o:0.63"></i>
+<i class="star" style="--x:75.04%;--y:47.01%;--s:1.2px;--c:#f4ddba;--o:0.58"></i>
+<i class="star" style="--x:77.82%;--y:15.67%;--s:1.7px;--c:#c2d3e1;--o:0.66"></i>
+<i class="star" style="--x:85.24%;--y:60.62%;--s:1.7px;--c:#f4ddba;--o:0.78"></i>
+<i class="star" style="--x:59.70%;--y:80.78%;--s:1.2px;--c:#e6eced;--o:0.43"></i>
+<i class="star" style="--x:75.59%;--y:37.35%;--s:1.2px;--c:#c2d3e1;--o:0.64"></i>
+<i class="star" style="--x:81.48%;--y:61.50%;--s:0.8px;--c:#f4ddba;--o:0.38"></i>
+<i class="star" style="--x:20.22%;--y:35.03%;--s:0.8px;--c:#c2d3e1;--o:0.26"></i>
+<i class="star" style="--x:46.05%;--y:12.45%;--s:0.8px;--c:#c2d3e1;--o:0.47"></i>
+<i class="star" style="--x:40.02%;--y:54.20%;--s:1.2px;--c:#e6eced;--o:0.84"></i>
+<i class="star" style="--x:30.62%;--y:61.54%;--s:1.2px;--c:#c2d3e1;--o:0.66"></i>
+<i class="star" style="--x:83.31%;--y:40.05%;--s:1.2px;--c:#f4ddba;--o:0.45"></i>
+<i class="star" style="--x:50.79%;--y:57.29%;--s:2.3px;--c:#c2d3e1;--o:0.63"></i>
+<i class="star" style="--x:22.87%;--y:85.71%;--s:0.8px;--c:#c2d3e1;--o:0.30"></i>
+<i class="star" style="--x:80.89%;--y:18.03%;--s:0.8px;--c:#f4ddba;--o:0.54"></i>
+<i class="star" style="--x:69.28%;--y:35.17%;--s:1.7px;--c:#f4ddba;--o:0.66"></i>
+<i class="star" style="--x:51.74%;--y:38.60%;--s:1.2px;--c:#f4ddba;--o:0.69"></i>
+<i class="star" style="--x:25.75%;--y:11.30%;--s:1.2px;--c:#c2d3e1;--o:0.26"></i>
+<i class="star" style="--x:62.30%;--y:52.00%;--s:1.2px;--c:#c2d3e1;--o:0.70"></i>
+<i class="star" style="--x:24.12%;--y:53.60%;--s:0.8px;--c:#c2d3e1;--o:0.61"></i>
+<i class="star" style="--x:30.66%;--y:11.85%;--s:1.2px;--c:#c2d3e1;--o:0.47"></i>
+<i class="star" style="--x:23.39%;--y:35.50%;--s:0.8px;--c:#c2d3e1;--o:0.82"></i>
+<i class="star" style="--x:38.04%;--y:28.53%;--s:2.3px;--c:#f4ddba;--o:0.33"></i>
+<i class="star" style="--x:74.15%;--y:75.52%;--s:1.7px;--c:#f4ddba;--o:0.73"></i>
+<i class="star" style="--x:75.73%;--y:63.59%;--s:1.2px;--c:#e6eced;--o:0.27"></i>
+<i class="star" style="--x:13.61%;--y:33.02%;--s:1.2px;--c:#c2d3e1;--o:0.66"></i>
+<i class="star" style="--x:57.96%;--y:42.60%;--s:0.8px;--c:#c2d3e1;--o:0.36"></i>
+<i class="star" style="--x:82.13%;--y:54.45%;--s:1.7px;--c:#f4ddba;--o:0.61"></i>
+<i class="star" style="--x:5.17%;--y:50.05%;--s:0.8px;--c:#c2d3e1;--o:0.63"></i>
+<i class="star" style="--x:24.93%;--y:44.49%;--s:2.3px;--c:#e6eced;--o:0.77"></i>
+<i class="star" style="--x:40.22%;--y:64.09%;--s:1.7px;--c:#c2d3e1;--o:0.60"></i>
+<i class="star" style="--x:55.86%;--y:18.45%;--s:1.2px;--c:#e6eced;--o:0.53"></i>
+<i class="star" style="--x:26.78%;--y:87.55%;--s:0.8px;--c:#c2d3e1;--o:0.26"></i>
+<i class="star" style="--x:18.99%;--y:84.95%;--s:1.7px;--c:#c2d3e1;--o:0.32"></i>
+<i class="star" style="--x:56.35%;--y:4.72%;--s:0.8px;--c:#e6eced;--o:0.65"></i>
+<i class="star" style="--x:73.37%;--y:47.85%;--s:0.8px;--c:#f4ddba;--o:0.39"></i>
+<i class="star" style="--x:53.58%;--y:18.64%;--s:1.2px;--c:#f4ddba;--o:0.69"></i>
+<i class="star" style="--x:64.43%;--y:9.84%;--s:2.3px;--c:#f4ddba;--o:0.72"></i>
+<i class="star" style="--x:21.73%;--y:60.97%;--s:2.3px;--c:#f4ddba;--o:0.84"></i>
+<i class="star" style="--x:69.34%;--y:51.42%;--s:1.2px;--c:#c2d3e1;--o:0.48"></i>
+<i class="star" style="--x:79.58%;--y:27.55%;--s:2.3px;--c:#c2d3e1;--o:0.52"></i>
+<i class="star" style="--x:37.37%;--y:59.17%;--s:1.7px;--c:#c2d3e1;--o:0.62"></i>
+<i class="star" style="--x:36.86%;--y:49.82%;--s:1.7px;--c:#f4ddba;--o:0.71"></i>
+<i class="star" style="--x:54.53%;--y:37.43%;--s:1.2px;--c:#f4ddba;--o:0.57"></i>
+<i class="star" style="--x:89.84%;--y:74.64%;--s:0.8px;--c:#e6eced;--o:0.39"></i>
+<i class="star" style="--x:60.92%;--y:47.68%;--s:1.7px;--c:#c2d3e1;--o:0.35"></i>
+<i class="star" style="--x:50.30%;--y:72.20%;--s:1.7px;--c:#f4ddba;--o:0.54"></i>
+<i class="star" style="--x:53.37%;--y:47.56%;--s:1.2px;--c:#f4ddba;--o:0.63"></i>
+<i class="star" style="--x:17.64%;--y:46.58%;--s:1.2px;--c:#c2d3e1;--o:0.31"></i>
+<i class="star" style="--x:49.40%;--y:27.22%;--s:2.3px;--c:#f4ddba;--o:0.33"></i>
+<i class="star" style="--x:38.44%;--y:91.16%;--s:0.8px;--c:#e6eced;--o:0.54"></i>
+<i class="star" style="--x:66.70%;--y:21.20%;--s:1.2px;--c:#e6eced;--o:0.42"></i>
+<i class="star" style="--x:58.65%;--y:58.98%;--s:2.3px;--c:#c2d3e1;--o:0.25"></i>
+<i class="star" style="--x:48.05%;--y:61.80%;--s:1.7px;--c:#e6eced;--o:0.65"></i>
+<i class="star" style="--x:82.34%;--y:32.26%;--s:1.7px;--c:#e6eced;--o:0.84"></i>
+<i class="star" style="--x:40.33%;--y:31.49%;--s:0.8px;--c:#e6eced;--o:0.79"></i>
+<i class="star" style="--x:46.66%;--y:6.03%;--s:2.3px;--c:#c2d3e1;--o:0.70"></i>
+<i class="star" style="--x:23.37%;--y:74.71%;--s:0.8px;--c:#e6eced;--o:0.30"></i>
+<i class="star" style="--x:31.02%;--y:73.69%;--s:0.8px;--c:#f4ddba;--o:0.28"></i>
+<i class="star" style="--x:44.37%;--y:54.57%;--s:1.2px;--c:#c2d3e1;--o:0.54"></i>
+<i class="star" style="--x:76.21%;--y:70.38%;--s:0.8px;--c:#c2d3e1;--o:0.66"></i>
+<i class="star" style="--x:84.06%;--y:76.91%;--s:1.2px;--c:#c2d3e1;--o:0.21"></i>
+<i class="star" style="--x:6.67%;--y:31.06%;--s:1.2px;--c:#e6eced;--o:0.59"></i>
+<i class="star" style="--x:48.97%;--y:10.90%;--s:0.8px;--c:#e6eced;--o:0.72"></i>
+<i class="star" style="--x:34.83%;--y:57.98%;--s:1.7px;--c:#c2d3e1;--o:0.37"></i>
+<i class="star" style="--x:84.55%;--y:76.28%;--s:0.8px;--c:#e6eced;--o:0.46"></i>
+<i class="star" style="--x:73.85%;--y:80.13%;--s:0.8px;--c:#c2d3e1;--o:0.39"></i>
+<i class="star" style="--x:60.83%;--y:52.13%;--s:2.3px;--c:#c2d3e1;--o:0.78"></i>
+<i class="star" style="--x:67.15%;--y:35.42%;--s:2.3px;--c:#f4ddba;--o:0.63"></i>
+<i class="star" style="--x:71.01%;--y:88.67%;--s:1.2px;--c:#e6eced;--o:0.37"></i>
+<i class="star" style="--x:82.52%;--y:47.51%;--s:1.7px;--c:#e6eced;--o:0.54"></i>
+<i class="star" style="--x:10.94%;--y:47.88%;--s:0.8px;--c:#f4ddba;--o:0.22"></i>
+<i class="star" style="--x:8.73%;--y:53.40%;--s:1.2px;--c:#c2d3e1;--o:0.37"></i>
+<i class="star" style="--x:72.74%;--y:68.42%;--s:0.8px;--c:#c2d3e1;--o:0.32"></i>
+<i class="star" style="--x:39.36%;--y:14.27%;--s:2.3px;--c:#f4ddba;--o:0.22"></i>
+<i class="star" style="--x:55.68%;--y:18.62%;--s:1.2px;--c:#f4ddba;--o:0.25"></i>
+<i class="star" style="--x:25.25%;--y:84.57%;--s:0.8px;--c:#e6eced;--o:0.41"></i>
+<i class="star" style="--x:37.74%;--y:76.06%;--s:2.3px;--c:#c2d3e1;--o:0.84"></i>
+<i class="star" style="--x:41.49%;--y:67.78%;--s:1.2px;--c:#c2d3e1;--o:0.39"></i>
+<i class="star" style="--x:61.65%;--y:75.63%;--s:0.8px;--c:#c2d3e1;--o:0.27"></i>
+<i class="star" style="--x:56.73%;--y:95.35%;--s:1.2px;--c:#e6eced;--o:0.21"></i>
+<i class="star" style="--x:68.40%;--y:45.19%;--s:0.8px;--c:#c2d3e1;--o:0.43"></i>
+<i class="star" style="--x:5.76%;--y:34.36%;--s:1.2px;--c:#f4ddba;--o:0.50"></i>
+<i class="star" style="--x:68.42%;--y:16.24%;--s:2.3px;--c:#f4ddba;--o:0.69"></i>
+<i class="star" style="--x:49.66%;--y:81.46%;--s:0.8px;--c:#e6eced;--o:0.76"></i>
+<i class="star" style="--x:30.87%;--y:39.03%;--s:1.7px;--c:#e6eced;--o:0.73"></i>
+<i class="star" style="--x:52.60%;--y:71.70%;--s:0.8px;--c:#f4ddba;--o:0.34"></i>
+<i class="bright" style="--x:28%;--y:37%"></i>
+<i class="bright" style="--x:57%;--y:19%"></i>
+<i class="bright" style="--x:72%;--y:45%"></i>
+<i class="bright" style="--x:47%;--y:59%"></i>
+<i class="bright" style="--x:32%;--y:75%"></i>
+<i class="bright" style="--x:79%;--y:68%"></i>
+<i class="bright" style="--x:64%;--y:83%"></i>
+</div>
+</main>
+<div class="footer" aria-hidden="true"></div>
+</div>
+</body>
+</html>
