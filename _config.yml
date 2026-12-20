@@ -1,0 +1,40 @@
+title: Decolonizing Astronomy
+url: https://decolonizingastronomy.ca
+baseurl: ''
+timezone: America/Toronto
+permalink: /blog/:title.html
+future: false
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name.html
+defaults:
+- scope:
+    path: ''
+    type: posts
+  values:
+    layout: post
+    nav: Blog
+- scope:
+    path: ''
+    type: projects
+  values:
+    layout: content-page
+    nav: Projects
+- scope:
+    path: about.html
+    type: pages
+  values:
+    layout: content-page
+    nav: About
+- scope:
+    path: resources.html
+    type: pages
+  values:
+    layout: content-page
+    nav: Resources
+exclude:
+- README.md
+- SETUP.md
+- Gemfile
+- Gemfile.lock

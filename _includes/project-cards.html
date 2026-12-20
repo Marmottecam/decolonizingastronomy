@@ -1,0 +1,1 @@
+<div class="projects">{% assign projects = site.projects | sort: 'order' %}{% for project in projects %}<article class="project"><h3>{{ project.card_title | default: project.title | escape }}</h3><p>{{ project.description | escape }}</p><a href="{{ project.url | relative_url }}">Explore project →</a></article>{% endfor %}</div>

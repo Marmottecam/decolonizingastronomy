@@ -1,0 +1,161 @@
+media:
+  input: assets
+  output: /assets
+  categories:
+  - image
+  rename: safe
+content:
+- name: articles
+  label: Blog articles
+  type: collection
+  path: _posts
+  format: yaml-frontmatter
+  filename: '{year}-{month}-{day}-{primary}.html'
+  subfolders: false
+  fields:
+  - name: title
+    type: string
+    label: Title
+    required: true
+  - name: date
+    type: date
+    label: Article date
+    required: true
+    options:
+      format: yyyy-MM-dd
+  - name: category_label
+    type: string
+    label: Category
+    required: true
+  - name: description
+    type: text
+    label: Short summary
+    required: true
+  - name: author
+    type: string
+    label: Author(s)
+  - name: cover
+    type: image
+    label: Cover image
+  - name: cover_alt
+    type: string
+    label: Cover image description
+  - name: published
+    type: boolean
+    label: Publish to website
+    default: false
+  - name: body
+    type: rich-text
+    label: Article or page text
+    options:
+      format: html
+      html:
+        keep:
+        - div.article-figure
+        - aside.related
+        - dl.threads
+- name: projects
+  label: Projects
+  type: collection
+  path: _projects
+  format: yaml-frontmatter
+  filename: '{primary}.html'
+  subfolders: false
+  fields:
+  - name: title
+    type: string
+    label: Project title
+    required: true
+  - name: kicker
+    type: string
+    label: Project type
+  - name: subtitle
+    type: text
+    label: Subtitle
+  - name: card_title
+    type: string
+    label: Short title
+  - name: description
+    type: text
+    label: Card summary
+  - name: order
+    type: number
+    label: Display order
+    default: 10
+  - name: body
+    type: rich-text
+    label: Article or page text
+    options:
+      format: html
+      html:
+        keep:
+        - div.article-figure
+        - aside.related
+        - dl.threads
+- name: home
+  label: Homepage
+  type: file
+  path: _data/home.yml
+  fields:
+  - name: heading
+    type: string
+    label: Heading
+    required: true
+  - name: lead
+    type: text
+    label: Lead statement
+  - name: introduction
+    type: text
+    label: Introduction
+  - name: companion_heading
+    type: string
+    label: Related initiatives heading
+  - name: companion_text
+    type: text
+    label: Related initiatives description
+- name: about
+  label: About
+  type: file
+  path: about.html
+  format: yaml-frontmatter
+  fields:
+  - name: title
+    type: string
+    label: Title
+    required: true
+  - name: subtitle
+    type: text
+    label: Subtitle
+  - name: body
+    type: rich-text
+    label: Article or page text
+    options:
+      format: html
+      html:
+        keep:
+        - div.article-figure
+        - aside.related
+        - dl.threads
+- name: resources
+  label: Resources
+  type: file
+  path: resources.html
+  format: yaml-frontmatter
+  fields:
+  - name: title
+    type: string
+    label: Title
+    required: true
+  - name: subtitle
+    type: text
+    label: Subtitle
+  - name: body
+    type: rich-text
+    label: Article or page text
+    options:
+      format: html
+      html:
+        keep:
+        - div.article-figure
+        - aside.related
+        - dl.threads

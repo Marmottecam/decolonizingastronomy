@@ -1,0 +1,10 @@
+- label: Home
+  url: /
+- label: Projects
+  url: /projects/
+- label: Blog
+  url: /blog/
+- label: Resources
+  url: /resources.html
+- label: About
+  url: /about.html
