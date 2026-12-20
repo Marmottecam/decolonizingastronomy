@@ -159,3 +159,272 @@ content:
         - div.article-figure
         - aside.related
         - dl.threads
+- name: appearance
+  label: Appearance
+  type: file
+  path: _data/design.yml
+  fields:
+  - name: palette
+    label: Colour palette
+    type: select
+    default: midnight
+    required: true
+    options:
+      values:
+      - value: midnight
+        label: Midnight blue & ivory (original)
+      - value: forest
+        label: Forest green & warm ivory
+      - value: slate
+        label: Ocean slate & cool white
+      - value: earth
+        label: Deep brown & parchment
+      - value: graphite
+        label: Graphite & silver
+  - name: typography
+    label: Typography
+    type: select
+    default: editorial
+    required: true
+    options:
+      values:
+      - value: editorial
+        label: Georgia + sans serif (original)
+      - value: book
+        label: Classic book / Palatino
+      - value: modern
+        label: Modern sans serif
+  - name: page_width
+    label: Site width
+    type: select
+    default: standard
+    required: true
+    options:
+      values:
+      - value: standard
+        label: Standard (original)
+      - value: narrow
+        label: Narrow
+      - value: wide
+        label: Wide
+  - name: spacing
+    label: Vertical spacing
+    type: select
+    default: standard
+    required: true
+    options:
+      values:
+      - value: standard
+        label: Standard (original)
+      - value: compact
+        label: Compact
+      - value: generous
+        label: Generous
+  - name: text_size
+    label: Article text size
+    type: select
+    default: standard
+    required: true
+    options:
+      values:
+      - value: standard
+        label: Standard (19 px)
+      - value: small
+        label: Smaller (17 px)
+      - value: large
+        label: Larger (21 px)
+  - name: corners
+    label: Card and button corners
+    type: select
+    default: square
+    required: true
+    options:
+      values:
+      - value: square
+        label: Square (original)
+      - value: soft
+        label: Rounded
+  - name: hero_background
+    label: Homepage hero background
+    type: select
+    default: dark
+    required: true
+    options:
+      values:
+      - value: dark
+        label: Dark
+      - value: light
+        label: Light
+  - name: cards
+    label: Blog and project columns (desktop)
+    type: select
+    default: three
+    required: true
+    options:
+      values:
+      - value: three
+        label: Three
+      - value: two
+        label: Two
+      - value: one
+        label: One
+  - name: image_fit
+    label: Blog cover image framing
+    type: select
+    default: contain
+    required: true
+    options:
+      values:
+      - value: contain
+        label: Show full image (original)
+      - value: cover
+        label: Fill frame / crop edges
+  - name: show_mark
+    label: Show the celestial symbol beside the site name
+    type: boolean
+    default: true
+  - name: footer_tagline
+    label: Footer text
+    type: string
+    default: Research, reflection, and dialogue.
+- name: home_layout
+  label: Homepage layout
+  type: file
+  path: _data/home_layout.yml
+  fields:
+  - name: hero_visual
+    label: Homepage hero illustration
+    type: select
+    default: chart
+    required: true
+    options:
+      values:
+      - value: chart
+        label: Celestial chart (original)
+      - value: photo
+        label: Photograph from Media
+      - value: none
+        label: Text only
+  - name: hero_photo
+    label: Hero photograph
+    type: image
+  - name: hero_photo_alt
+    label: Hero photograph description
+    type: string
+  - name: hero_position
+    label: Illustration position
+    type: select
+    default: right
+    required: true
+    options:
+      values:
+      - value: right
+        label: Right (original)
+      - value: left
+        label: Left
+  - name: section_order
+    label: Homepage section order
+    type: select
+    default: blog-first
+    required: true
+    options:
+      values:
+      - value: blog-first
+        label: Blog before projects (original)
+      - value: projects-first
+        label: Projects before blog
+  - name: show_blog
+    label: Show blog section
+    type: boolean
+    default: true
+  - name: show_projects
+    label: Show projects section
+    type: boolean
+    default: true
+  - name: show_companion
+    label: Show related initiatives section
+    type: boolean
+    default: true
+  - name: post_count
+    label: Number of recent articles
+    type: select
+    default: '3'
+    required: true
+    options:
+      values:
+      - value: '2'
+        label: '2'
+      - value: '3'
+        label: 3 (original)
+      - value: '4'
+        label: '4'
+      - value: '6'
+        label: '6'
+      - value: '9'
+        label: '9'
+  - name: show_introduction
+    label: Show older blog introduction
+    type: boolean
+    default: true
+  - name: show_project_button
+    label: Show projects button
+    type: boolean
+    default: true
+  - name: show_blog_button
+    label: Show blog button
+    type: boolean
+    default: true
+  - name: project_button
+    label: Projects button text
+    type: string
+    default: Explore projects
+  - name: blog_button
+    label: Blog button text
+    type: string
+    default: Read the blog
+  - name: blog_heading
+    label: Blog section heading
+    type: string
+    default: From the Decolonizing Astronomy Blog
+  - name: blog_link
+    label: Blog section link
+    type: string
+    default: All entries →
+  - name: projects_heading
+    label: Projects section heading
+    type: string
+    default: Projects and research themes
+  - name: projects_link
+    label: Projects section link
+    type: string
+    default: All projects →
+  - name: companion_link
+    label: Related initiatives link
+    type: string
+    default: Explore connections →
+- name: navigation
+  label: Navigation
+  type: file
+  path: _data/nav.yml
+  list: true
+  fields:
+  - name: label
+    label: Menu label
+    type: string
+    required: true
+  - name: url
+    label: Destination
+    type: select
+    required: true
+    options:
+      values:
+      - value: /
+        label: Home
+      - value: /projects/
+        label: Projects
+      - value: /blog/
+        label: Blog
+      - value: /resources.html
+        label: Resources
+      - value: /about.html
+        label: About
