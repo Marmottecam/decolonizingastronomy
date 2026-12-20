@@ -1,0 +1,19 @@
+hero_visual: chart
+hero_photo: ''
+hero_photo_alt: ''
+hero_position: right
+section_order: blog-first
+show_blog: true
+show_projects: true
+show_companion: true
+post_count: '3'
+show_introduction: true
+show_project_button: true
+show_blog_button: true
+project_button: Explore projects
+blog_button: Read the blog
+blog_heading: From the Decolonizing Astronomy Blog
+blog_link: All entries →
+projects_heading: Projects and research themes
+projects_link: All projects →
+companion_link: Explore connections →

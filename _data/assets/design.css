@@ -1,0 +1,44 @@
+/* Optional CMS appearance settings. Existing defaults in style.css are preserved. */
+body.palette-forest{--navy:#192f2a;--navy2:#29433b;--ivory:#f6f3e9;--ink:#23362d;--muted:#506457;--gold:#e3c58e;--line:#d7d8c7}
+body.palette-slate{--navy:#172c40;--navy2:#24465b;--ivory:#f1f6f7;--ink:#203541;--muted:#435e6c;--gold:#a8d9e5;--line:#c9dce2}
+body.palette-earth{--navy:#382a24;--navy2:#4e372d;--ivory:#f6eee1;--ink:#3b2b23;--muted:#66584d;--gold:#f0c79a;--line:#d8c8b4}
+body.palette-graphite{--navy:#232428;--navy2:#383b42;--ivory:#f4f4f2;--ink:#25282b;--muted:#555a60;--gold:#d7d9dd;--line:#d4d5d7}
+body:not(.palette-midnight) .story-card{background:var(--ivory)}
+body:not(.palette-midnight) .companion,body:not(.palette-midnight) .related{background:var(--line)}
+body:not(.palette-midnight) .story-card .story-image{background:var(--navy2)}
+.palette-forest .eyebrow{color:#44634b}.palette-slate .eyebrow{color:#38596a}.palette-earth .eyebrow{color:#80512e}.palette-graphite .eyebrow{color:#565960}
+body:not(.palette-midnight) .project{border-top-color:var(--muted)}
+.pagehead .eyebrow{color:var(--gold)}
+.typography-book h1,.typography-book h2,.typography-book h3,.typography-book .prose,.typography-book .hero .lede,.typography-book .brand,.typography-book .footer strong{font-family:Palatino,"Palatino Linotype","Book Antiqua",Georgia,serif}
+.typography-modern h1,.typography-modern h2,.typography-modern h3,.typography-modern .prose,.typography-modern .hero .lede,.typography-modern .brand,.typography-modern .footer strong{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.typography-modern h1,.typography-modern h2,.typography-modern h3{font-weight:550;letter-spacing:-.04em}
+.page-width-narrow .wrap{max-width:1000px}.page-width-wide .wrap{max-width:1400px}
+.page-width-narrow .hero .wrap{gap:40px}
+.spacing-compact .section{padding-block:38px}.spacing-compact .pagehead{padding-block:38px}.spacing-compact .hero .wrap{padding-block:42px}
+.spacing-generous .section{padding-block:88px}.spacing-generous .pagehead{padding-block:80px}.spacing-generous .hero .wrap{padding-block:92px}
+.text-size-small .prose{font-size:17px}.text-size-large .prose{font-size:21px}
+.corners-soft .button,.corners-soft .story-card,.corners-soft .story-image,.corners-soft .hero-photo{border-radius:12px}.corners-soft .story-image{border-bottom-left-radius:0;border-bottom-right-radius:0}
+.hero-background-light .hero{background:var(--ivory);color:var(--ink)}
+.hero-background-light .hero .lede{color:var(--ink)}.hero-background-light .hero .note{color:var(--muted)}
+.hero-background-light .hero .button.primary{background:var(--navy);color:var(--ivory);border-color:var(--navy)}
+.hero-background-light .hero .button.secondary{color:var(--ink);border-color:var(--muted)}
+.hero-background-light .hero .sky{box-shadow:0 0 55px #172c4020}
+.hero-photo{width:100%;max-width:550px;max-height:560px;object-fit:contain;justify-self:end}
+.hero.hero-visual-none .wrap{display:block}.hero.hero-visual-none h1{max-width:16em}
+.hero.hero-position-left:not(.hero-visual-none) .wrap{grid-template-columns:.75fr 1.25fr}
+.hero-position-left .hero-copy{grid-column:2;grid-row:1}.hero-position-left .sky,.hero-position-left .hero-photo{grid-column:1;grid-row:1;justify-self:start}
+.hero-background-light .hero-photo{background:transparent}
+.cards-two .story-grid,.cards-two .projects{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cards-one .story-grid,.cards-one .projects{grid-template-columns:minmax(0,1fr)}
+.image-fit-cover .story-card .story-image img{object-fit:cover}
+.image-fit-contain .story-card .story-image img{object-fit:contain}
+@media (min-width:761px) and (max-width:950px){.cards-three .story-grid,.cards-three .projects{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .wrap{gap:35px}}
+@media(max-width:760px){
+ .hero.hero-position-left:not(.hero-visual-none) .wrap,.hero .wrap{grid-template-columns:1fr}
+ .hero-position-left .hero-copy,.hero-position-left .sky,.hero-position-left .hero-photo{grid-column:auto;grid-row:auto}
+ .hero-photo{justify-self:center!important;max-height:440px}
+ .cards-three .story-grid,.cards-three .projects,.cards-two .story-grid,.cards-two .projects,.cards-one .story-grid,.cards-one .projects{grid-template-columns:minmax(0,1fr)}
+ .spacing-generous .hero .wrap,.spacing-generous .section,.spacing-generous .pagehead{padding-block:56px}
+ .spacing-compact .hero .wrap,.spacing-compact .section,.spacing-compact .pagehead{padding-block:30px}
+ .brand{white-space:normal}
+}

@@ -1,0 +1,11 @@
+palette: midnight
+typography: editorial
+page_width: standard
+spacing: standard
+text_size: standard
+corners: square
+hero_background: dark
+cards: three
+image_fit: contain
+show_mark: true
+footer_tagline: Research, reflection, and dialogue.
