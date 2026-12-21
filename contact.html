@@ -1,0 +1,58 @@
+---
+layout: default
+nav: Contact
+title: Contact us
+permalink: /contact.html
+---
+{% assign contact = site.data.contact %}
+{% assign form_id = contact.formspree_id | default: '' | strip %}
+{% assign enabled = false %}
+{% if contact.enabled == true and form_id != '' %}{% assign enabled = true %}{% endif %}
+<section class="pagehead">
+  <div class="wrap">
+    <h1>{{ contact.heading | default: 'Contact us' | escape }}</h1>
+    <p>{{ contact.introduction | escape }}</p>
+  </div>
+</section>
+<style>
+.contact-page{max-width:780px;margin:auto;padding:48px 36px 70px}
+.contact-form{font:16px/1.6 system-ui,-apple-system,sans-serif}
+.contact-form fieldset{margin:0;padding:0;border:0;min-width:0}
+.contact-form .contact-row{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.contact-form label{display:block;font-weight:650;margin:0 0 6px}
+.contact-form input,.contact-form textarea{display:block;width:100%;border:1px solid var(--muted);background:#fff;color:#24323b;padding:12px;font:inherit;border-radius:3px;margin-bottom:22px}
+.contact-form textarea{min-height:180px;resize:vertical}
+.contact-form input:focus,.contact-form textarea:focus{outline:3px solid var(--gold);outline-offset:2px}
+.contact-form .contact-note{font-size:14px;color:var(--muted);margin:20px 0}
+.contact-form fieldset:disabled{opacity:.65}
+.contact-form button{font:inherit;cursor:pointer}
+.contact-form button:disabled{cursor:not-allowed}
+.contact-notice{border-left:3px solid var(--gold);padding:12px 16px;margin-bottom:24px;background:var(--line)}
+@media(max-width:600px){.contact-page{padding:32px 23px 50px}.contact-form .contact-row{grid-template-columns:1fr;gap:0}}
+</style>
+<div class="contact-page">
+  {% unless enabled %}
+  <p class="contact-notice">The contact form is not accepting submissions yet.</p>
+  {% endunless %}
+  <form class="contact-form" {% if enabled %}action="https://formspree.io/f/{{ form_id | url_encode | escape }}" method="post"{% endif %}>
+    <fieldset {% unless enabled %}disabled{% endunless %}>
+      <p class="contact-note">All fields are required.</p>
+      <div class="contact-row">
+        <div>
+          <label for="contact-name">Name</label>
+          <input id="contact-name" name="name" type="text" autocomplete="name" maxlength="160" required>
+        </div>
+        <div>
+          <label for="contact-email">Email address</label>
+          <input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+        </div>
+      </div>
+      <label for="contact-subject">Subject</label>
+      <input id="contact-subject" name="subject" type="text" maxlength="200" required>
+      <label for="contact-message">Message</label>
+      <textarea id="contact-message" name="message" rows="7" maxlength="6000" required></textarea>
+      <p class="contact-note">{{ contact.privacy_note | escape }} Submissions are processed by <a href="https://formspree.io/legal/privacy-policy/" rel="noopener">Formspree</a>.</p>
+      <button type="submit" class="button primary">{{ contact.button_label | default: 'Send message' | escape }}</button>
+    </fieldset>
+  </form>
+</div>
