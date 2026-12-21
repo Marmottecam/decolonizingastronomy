@@ -428,3 +428,30 @@ content:
         label: Resources
       - value: /about.html
         label: About
+      - value: /contact.html
+        label: Contact us
+- name: contact
+  label: Contact us
+  type: file
+  path: _data/contact.yml
+  fields:
+  - name: heading
+    label: Heading
+    type: string
+    required: true
+  - name: introduction
+    label: Introduction
+    type: text
+  - name: enabled
+    label: Enable email submissions
+    type: boolean
+    default: false
+  - name: formspree_id
+    label: Formspree form ID (not the full URL)
+    type: string
+  - name: button_label
+    label: Send button text
+    type: string
+  - name: privacy_note
+    label: Privacy notice
+    type: text
