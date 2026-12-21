@@ -1,6 +1,8 @@
 heading: Contact us
 introduction: We welcome questions, comments, and enquiries about Decolonizing Astronomy.
-enabled: false
-formspree_id: ''
+enabled: true
+formspree_id: xdezwpay
 button_label: Send message
-privacy_note: We use your details to respond to your enquiry. Please avoid including sensitive or confidential information.
+privacy_note: >-
+  We use your details to respond to your enquiry. Please avoid including
+  sensitive or confidential information.
